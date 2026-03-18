@@ -1,50 +1,59 @@
+# 🎯 Quiz Portal System
 
-# My Project 
+> A simple and interactive **Quiz Portal Web Application** built using **JSP, Servlets, and Session Tracking** to simulate an online quiz environment.
 
-# Attendance Viewer System
+---
 
-A simple web-based Attendance Viewer System built using **JSP, Servlets, and HttpSession**.  
-This project allows a student to log in, view attendance details, access protected pages through session-based authentication, and log out securely.
+## 🌟 Overview
 
-## Features
+This project allows users to:
 
-- Student login page
-- Session-based authentication
-- Dashboard to view attendance details
-- Protected pages accessible only after login
-- Logout option to end session
-- Simple and professional UI
+🧠 Attempt quiz questions  
+📄 Navigate between questions  
+📊 View final results instantly  
+🔐 Maintain session-based flow  
 
-## Technologies Used
+It is designed to demonstrate **core Java Web Development concepts** in a clean and structured way.
 
-- Java
-- JSP
-- Servlets
-- HttpSession
-- HTML
-- CSS
-- Apache Tomcat
-- IntelliJ IDEA
+---
 
-## Project Structure
+## 🚀 Features
+
+✨ User login page  
+✨ Multiple-choice quiz interface  
+✨ Session-based answer tracking  
+✨ Automatic result calculation  
+✨ Result display page  
+✨ Clean and minimal UI  
+
+---
+
+## 🧠 Tech Stack
+
+- 💻 Java (Servlets)
+- 🌐 JSP, HTML, CSS
+- 🔐 HttpSession
+- ⚙️ Apache Tomcat
+- 🧩 MVC-based structure
+
+---
+
+## 📂 Project Structure
 
 ```text
-AttendanceViewerSystem/
+quiz/
 │
 ├── src/
 │   └── main/
-│       ├── java/
-│       │   └── com/example/
-│       │       ├── LoginServlet.java
-│       │       └── LogoutServlet.java
-│       │
+│       ├── resources/
 │       └── webapp/
-│           ├── index.jsp
-│           ├── dashboard.jsp
-│           ├── logout.jsp
+│           ├── index.jsp      # Entry page
+│           ├── login.jsp      # Login page
+│           ├── exam.jsp       # Quiz questions
+│           ├── result.jsp     # Result display
 │           └── WEB-INF/
-│               └── web.xml
+│               └── web.xml    # Configuration
 │
-├── pom.xml
-└── README.md
-
+├── target/                    # Build files
+├── pom.xml                    # Maven config
+└── README.md                  # Project documentation
